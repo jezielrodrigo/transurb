@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transurb Bauru - Transporte Público Inteligente</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Sistema de transporte público de Bauru - horários, cartões, itinerários e informações sobre as linhas de ônibus">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav__container">
+            <div class="nav__brand">
+                <h1>Transurb Bauru</h1>
+            </div>
+            <button class="nav__toggle" id="navToggle" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav__menu" id="navMenu">
+                <a href="#home" class="nav__link">Início</a>
+                <a href="#cartoes" class="nav__link">Cartões</a>
+                <a href="#pontos-venda" class="nav__link">Pontos de Venda</a>
+                <a href="#horarios" class="nav__link">Horários</a>
+                <a href="#passe-escolar" class="nav__link">Passe Escolar</a>
+                <a href="#empresas" class="nav__link">Empresas</a>
+                <a href="#vale-transporte" class="nav__link">Vale Transporte</a>
+                <a href="#contato" class="nav__link">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main" id="main">
+        <!-- Home Section -->
+        <section class="section section--home" id="home">
+            <div class="container">
+                <!-- Hero Section -->
+                <div class="hero">
+                    <div class="hero__content">
+                        <h1 class="hero__title">Para onde você vai?</h1>
+                        <p class="hero__subtitle">Encontre sua rota de forma rápida e inteligente</p>
+                        <div class="search-box">
+                            <input type="text" class="search-box__input" placeholder="Digite seu destino..." aria-label="Buscar destino">
+                            <button class="search-box__button btn btn--primary">Buscar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Access Cards -->
+                <div class="quick-access">
+                    <h2 class="section__title">Acesso Rápido</h2>
+                    <div class="quick-access__grid">
+                        <div class="quick-card" data-section="cartoes">
+                            <div class="quick-card__icon">🎫</div>
+                            <h3 class="quick-card__title">Cartões</h3>
+                            <p class="quick-card__text">Tipos de cartão e tarifas</p>
+                        </div>
+                        <div class="quick-card" data-section="horarios">
+                            <div class="quick-card__icon">🕒</div>
+                            <h3 class="quick-card__title">Horários</h3>
+                            <p class="quick-card__text">Consulte linhas e itinerários</p>
+                        </div>
+                        <div class="quick-card" data-section="pontos-venda">
+                            <div class="quick-card__icon">🏪</div>
+                            <h3 class="quick-card__title">Pontos de Venda</h3>
+                            <p class="quick-card__text">Onde comprar e recarregar</p>
+                        </div>
+                        <div class="quick-card" data-section="passe-escolar">
+                            <div class="quick-card__icon">🎓</div>
+                            <h3 class="quick-card__title">Passe Escolar</h3>
+                            <p class="quick-card__text">Cadastro estudantil 2025</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Real-time Info -->
+                <div class="realtime-info">
+                    <h2 class="section__title">Informações em Tempo Real</h2>
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <h3>Tarifa Atual</h3>
+                            <p class="info-card__value">R$ 5,75</p>
+                            <small>Cartão comum</small>
+                        </div>
+                        <div class="info-card">
+                            <h3>Estudante</h3>
+                            <p class="info-card__value">R$ 2,88</p>
+                            <small>50% desconto</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Partner Companies -->
+                <div class="partners">
+                    <h2 class="section__title">Empresas Parceiras</h2>
+                    <div class="partners__grid">
+                        <div class="partner-card partner-card--grande-bauru">
+                            <div class="partner-card__header">
+                                <h3>Grande Bauru</h3>
+                                <span class="partner-badge">Principal</span>
+                            </div>
+                            <div class="partner-stats">
+                                <div class="stat">
+                                    <span class="stat__number">49</span>
+                                    <span class="stat__label">Linhas</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat__number">160</span>
+                                    <span class="stat__label">Ônibus</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat__number">65k</span>
+                                    <span class="stat__label">Passageiros/dia</span>
+                                </div>
+                            </div>
+                            <p class="partner-card__contact">(14) 4009-1700</p>
+                        </div>
+                        
+                        <div class="partner-card partner-card--cidade-sem-limites">
+                            <div class="partner-card__header">
+                                <h3>Cidade Sem Limites</h3>
+                                <span class="partner-badge">Regional</span>
+                            </div>
+                            <div class="partner-stats">
+                                <div class="stat">
+                                    <span class="stat__number">17</span>
+                                    <span class="stat__label">Linhas</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat__number">494</span>
+                                    <span class="stat__label">Paradas</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat__number">10</span>
+                                    <span class="stat__label">Novos ônibus</span>
+                                </div>
+                            </div>
+                            <p class="partner-card__contact">(14) 3201-1600</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cards Section -->
+        <section class="section section--hidden" id="cartoes">
+            <div class="container">
+                <h1 class="section__title">Cartões e Tarifas</h1>
+                
+                <div class="fare-info">
+                    <div class="fare-card">
+                        <h3>Tarifa Comum</h3>
+                        <div class="fare-price">R$ 5,75</div>
+                    </div>
+                    <div class="fare-card">
+                        <h3>Tarifa Estudante</h3>
+                        <div class="fare-price">R$ 2,88</div>
+                        <small>50% desconto</small>
+                    </div>
+                </div>
+
+                <div class="card-types">
+                    <div class="card-type">
+                        <h3>Cartão Cadastrado</h3>
+                        <p>Viabiliza integração de viagens, pode ser bloqueado, créditos transferíveis</p>
+                        <ul class="benefits-list">
+                            <li>Integração gratuita entre linhas</li>
+                            <li>Bloqueio em caso de perda</li>
+                            <li>Transferência de créditos</li>
+                            <li>Aceita vale-transporte</li>
+                        </ul>
+                        <div class="requirements">
+                            <strong>Requisitos:</strong> CPF, RG, primeira compra 5 tarifas
+                        </div>
+                    </div>
+
+                    <div class="card-type">
+                        <h3>Cartão Estudante</h3>
+                        <p>Personalizado com foto, para alunos regulares - R$ 2,88 (50% desconto)</p>
+                        <ul class="benefits-list">
+                            <li>Desconto de 50% na tarifa</li>
+                            <li>Até 50 viagens por mês</li>
+                            <li>Cartão personalizado com foto</li>
+                        </ul>
+                        <div class="requirements">
+                            <strong>Requisitos:</strong> RG ou certidão, declaração escolar atualizada
+                        </div>
+                    </div>
+
+                    <div class="card-type">
+                        <h3>Cartão Avulso</h3>
+                        <p>Para deslocamentos eventuais, não aceita recarga</p>
+                        <div class="avulso-options">
+                            <span class="avulso-option">1 crédito</span>
+                            <span class="avulso-option">2 créditos</span>
+                            <span class="avulso-option">5 créditos</span>
+                            <span class="avulso-option">10 créditos</span>
+                            <span class="avulso-option">15 créditos</span>
+                        </div>
+                        <ul class="benefits-list">
+                            <li>Sem necessidade de cadastro</li>
+                            <li>Não recarregável</li>
+                            <li>Sem integração</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-type">
+                        <h3>Passe Cidadão - Idosos</h3>
+                        <p>Para pessoas com 65+ anos - Gratuito</p>
+                        <div class="requirements">
+                            <strong>Requisitos:</strong> RG, CPF, atestado de residência
+                        </div>
+                    </div>
+
+                    <div class="card-type">
+                        <h3>Cartão Idoso 60-64</h3>
+                        <p>Para pessoas entre 60-64 anos - Gratuito</p>
+                        <ul class="benefits-list">
+                            <li>30 acessos mensais não cumulativos</li>
+                            <li>Válido por 1 ano (renovável)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sales Points Section -->
+        <section class="section section--hidden" id="pontos-venda">
+            <div class="container">
+                <h1 class="section__title">Pontos de Venda</h1>
+                
+                <div class="sales-point main-store">
+                    <h3>🏢 Loja Transurb (Principal)</h3>
+                    <p><strong>Endereço:</strong> Rua Ezequiel Ramos, 6-77, Centro</p>
+                    <p><strong>Horário:</strong> Segunda a sexta: 8h30 às 18h</p>
+                    <p><strong>Telefone:</strong> (14) 3321-4200</p>
+                    <div class="services">
+                        <span class="service-badge">Cadastramento</span>
+                        <span class="service-badge">Vendas</span>
+                        <span class="service-badge">Recarga</span>
+                        <span class="service-badge">Bloqueio</span>
+                    </div>
+                </div>
+
+                <div class="sales-points-grid">
+                    <div class="sales-point">
+                        <h3>📚 Livraria Jalovi</h3>
+                        <p><strong>Endereço:</strong> Avenida Rodrigues Alves, 6-34, Centro</p>
+                        <p><strong>Horário:</strong> Seg-sex: 8h30-11h e 13h-18h, Sáb: 9h30-13h e 14h-17h</p>
+                        <div class="services">
+                            <span class="service-badge">Cadastramento</span>
+                            <span class="service-badge">Vendas</span>
+                            <span class="service-badge">Recarga</span>
+                        </div>
+                    </div>
+
+                    <div class="sales-point">
+                        <h3>🛒 Confiança Max</h3>
+                        <p><strong>Endereço:</strong> Avenida Getúlio Vargas, 3-30, Jardim Estoril</p>
+                        <p><strong>Horário:</strong> Seg-sex: 8h30-11h e 12h30-18h, Sáb: 9h-13h</p>
+                        <div class="services">
+                            <span class="service-badge">Cadastramento</span>
+                            <span class="service-badge">Vendas</span>
+                            <span class="service-badge">Recarga</span>
+                        </div>
+                    </div>
+
+                    <div class="sales-point">
+                        <h3>🛍️ Empório Cultural (Bauru Shopping)</h3>
+                        <p><strong>Endereço:</strong> R. Henrique Savi, 15-55, Jd. Planalto</p>
+                        <p><strong>Horário:</strong> Seg-sex: 10h-18h, Sáb: 10h-14h</p>
+                        <div class="services">
+                            <span class="service-badge">Vendas</span>
+                            <span class="service-badge">Recarga</span>
+                        </div>
+                    </div>
+
+                    <div class="sales-point">
+                        <h3>🎓 Unesp - Dacel</h3>
+                        <p><strong>Endereço:</strong> Av. Eng. Luiz Edmundo C. Coube, 14-01</p>
+                        <p><strong>Horário:</strong> Seg-sex: 10h30-13h30 e 15h45-18h45</p>
+                        <div class="services">
+                            <span class="service-badge">Vendas</span>
+                            <span class="service-badge">Recarga</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Schedules Section -->
+        <section class="section section--hidden" id="horarios">
+            <div class="container">
+                <h1 class="section__title">Horários e Linhas</h1>
+                
+                <div class="search-line">
+                    <input type="text" class="form-control" placeholder="Buscar linha por número, nome ou bairro..." aria-label="Buscar linha">
+                    <button class="btn btn--primary">Buscar Linha</button>
+                </div>
+
+                <div class="companies-info">
+                    <div class="company-info">
+                        <h3>Grande Bauru</h3>
+                        <div class="company-stats">
+                            <div>📍 49 linhas ativas</div>
+                            <div>🚌 160 ônibus na frota</div>
+                            <div>👥 65 mil passageiros/dia</div>
+                            <div>⏰ Cobertura 24 horas</div>
+                        </div>
+                        <p>🛰️ <strong>GPS em tempo real:</strong> Todos os ônibus equipados com rastreamento</p>
+                    </div>
+
+                    <div class="company-info">
+                        <h3>Cidade Sem Limites</h3>
+                        <div class="company-stats">
+                            <div>📍 17 linhas ativas</div>
+                            <div>🚏 494 paradas</div>
+                            <div>🆕 10 novos ônibus Torino (2024)</div>
+                            <div>🌱 Motores Euro VI (baixa emissão)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-features">
+                    <h3>🗺️ Recursos Disponíveis</h3>
+                    <ul class="features-list">
+                        <li>Rastreamento GPS em tempo real</li>
+                        <li>Previsão de chegada nos pontos</li>
+                        <li>Mapa interativo das linhas</li>
+                        <li>Planejador de viagem inteligente</li>
+                        <li>Alertas de atrasos e mudanças</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Student Pass Section -->
+        <section class="section section--hidden" id="passe-escolar">
+            <div class="container">
+                <h1 class="section__title">Passe Escolar 2025</h1>
+                
+                <div class="student-info">
+                    <div class="highlight-box">
+                        <h3>💡 Cadastro 2025 Disponível</h3>
+                        <p>Sistema online Sicade Web para renovação automática</p>
+                        <p><strong>📅 Sem prazo limite para cadastro anual</strong></p>
+                    </div>
+
+                    <div class="student-fare">
+                        <h3>💰 Tarifa Estudante</h3>
+                        <div class="student-price">R$ 2,88</div>
+                        <p>50% de desconto na tarifa comum</p>
+                    </div>
+                </div>
+
+                <div class="registration-options">
+                    <div class="registration-type">
+                        <h3>🆕 Primeiro Cadastro (Alunos Novos)</h3>
+                        <p><strong>Local:</strong> Loja Transurb (Rua Ezequiel Ramos, 6-77)</p>
+                        <h4>Documentos Necessários:</h4>
+                        <ul>
+                            <li>Documento com foto (RG ou certidão)</li>
+                            <li>Declaração escolar de 2024</li>
+                            <li>Primeira compra: 10 tarifas</li>
+                        </ul>
+                    </div>
+
+                    <div class="registration-type">
+                        <h3>🔄 Renovação (Alunos Existentes)</h3>
+                        <p><strong>Sistema:</strong> Sicade Web (online)</p>
+                        <p><strong>Aprovação:</strong> 2 dias úteis após envio</p>
+                        <p>Formulário online disponível para estudantes já cadastrados</p>
+                    </div>
+                </div>
+
+                <div class="student-rules">
+                    <h3>📋 Regras do Passe Escolar</h3>
+                    <ul>
+                        <li>Válido apenas para estudantes regulares</li>
+                        <li>Limite de 50 viagens por mês</li>
+                        <li>Cartão personalizado com foto</li>
+                        <li>Renovação anual obrigatória</li>
+                        <li>Uso exclusivo do titular</li>
+                    </ul>
+                </div>
+
+                <div class="contact-info">
+                    <h3>📞 Dúvidas sobre Passe Escolar</h3>
+                    <p><strong>Telefone:</strong> (14) 3321-4200</p>
+                    <p><strong>Atendimento:</strong> Segunda a sexta, 8h30 às 18h</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Companies Section -->
+        <section class="section section--hidden" id="empresas">
+            <div class="container">
+                <h1 class="section__title">Empresas Parceiras</h1>
+                
+                <div class="company-detailed">
+                    <div class="company-header">
+                        <h2>🚌 Grande Bauru</h2>
+                        <div class="company-badge">Empresa Principal</div>
+                    </div>
+                    
+                    <div class="company-stats-detailed">
+                        <div class="stat-item">
+                            <span class="stat-number">1M+</span>
+                            <span class="stat-label">km rodados/mês</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">49</span>
+                            <span class="stat-label">linhas ativas</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">160</span>
+                            <span class="stat-label">ônibus na frota</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">65k</span>
+                            <span class="stat-label">passageiros/dia</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">24h</span>
+                            <span class="stat-label">cobertura diária</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">408</span>
+                            <span class="stat-label">funcionários</span>
+                        </div>
+                    </div>
+
+                    <div class="company-features">
+                        <h3>🛠️ Recursos e Tecnologia</h3>
+                        <ul>
+                            <li>GPS tempo real em todos os veículos</li>
+                            <li>Centro de Controle Operacional</li>
+                            <li>3 vans especializadas para deficiências severas</li>
+                            <li>Acessibilidade total na frota</li>
+                            <li>6.5 mil m² de área construída</li>
+                        </ul>
+                    </div>
+
+                    <div class="company-contact">
+                        <h3>📧 Contato Grande Bauru</h3>
+                        <p><strong>Telefone:</strong> (14) 4009-1700</p>
+                        <p><strong>Endereço:</strong> Rua Sérgio Arcângelo, 3-1, marginal da Rodovia Marechal Rondon</p>
+                    </div>
+                </div>
+
+                <div class="company-detailed">
+                    <div class="company-header">
+                        <h2>🌆 Cidade Sem Limites</h2>
+                        <div class="company-badge">Empresa Regional</div>
+                    </div>
+                    
+                    <div class="company-stats-detailed">
+                        <div class="stat-item">
+                            <span class="stat-number">17</span>
+                            <span class="stat-label">linhas ativas</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">494</span>
+                            <span class="stat-label">paradas</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10</span>
+                            <span class="stat-label">novos ônibus 2024</span>
+                        </div>
+                    </div>
+
+                    <div class="company-features">
+                        <h3>🌱 Inovação e Sustentabilidade</h3>
+                        <ul>
+                            <li>10 novos ônibus Torino adquiridos em 2024</li>
+                            <li>Motores Euro VI com baixa emissão de poluentes</li>
+                            <li>Tecnologia moderna em toda a frota</li>
+                            <li>Foco na eficiência e conforto</li>
+                        </ul>
+                    </div>
+
+                    <div class="company-contact">
+                        <h3>📧 Contato Cidade Sem Limites</h3>
+                        <p><strong>Telefone:</strong> (14) 3201-1600</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Corporate Transport Section -->
+        <section class="section section--hidden" id="vale-transporte">
+            <div class="container">
+                <h1 class="section__title">Vale Transporte Empresarial</h1>
+                
+                <div class="corporate-info">
+                    <div class="highlight-box">
+                        <h3>🏢 Sistema para Empresas</h3>
+                        <p>Gerencie o vale-transporte dos seus funcionários de forma digital e automatizada</p>
+                    </div>
+
+                    <div class="system-access">
+                        <h3>💻 Acesso ao Sistema</h3>
+                        <p>Utilize nossa plataforma online para cadastrar funcionários e gerenciar créditos:</p>
+                        <a href="https://max00109.itstransdata.com/TDMaxWebCommerce/" target="_blank" class="btn btn--primary">
+                            Acessar Sistema Empresarial
+                        </a>
+                    </div>
+
+                    <div class="corporate-features">
+                        <h3>⚡ Funcionalidades</h3>
+                        <ul class="features-list">
+                            <li>Cadastro automático de funcionários</li>
+                            <li>Recarga automática via catracas</li>
+                            <li>Controle de gastos em tempo real</li>
+                            <li>Relatórios detalhados de uso</li>
+                            <li>Gestão centralizada de créditos</li>
+                            <li>Bloqueio/desbloqueio de cartões</li>
+                        </ul>
+                    </div>
+
+                    <div class="how-to-register">
+                        <h3>📝 Como Cadastrar sua Empresa</h3>
+                        <ol>
+                            <li>Acesse o sistema online empresarial</li>
+                            <li>Realize o cadastro da empresa</li>
+                            <li>Adicione os dados dos funcionários</li>
+                            <li>Configure os valores de recarga</li>
+                            <li>Ative o vale-transporte automático</li>
+                        </ol>
+                    </div>
+
+                    <div class="corporate-benefits">
+                        <h3>✅ Vantagens do Sistema</h3>
+                        <div class="benefits-grid">
+                            <div class="benefit-item">
+                                <h4>Economia</h4>
+                                <p>Redução de custos administrativos</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h4>Controle</h4>
+                                <p>Monitoramento completo do uso</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h4>Automação</h4>
+                                <p>Recarga automática dos cartões</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h4>Relatórios</h4>
+                                <p>Dados detalhados para gestão</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="corporate-contact">
+                    <h3>📞 Suporte Empresarial</h3>
+                    <p><strong>Telefone:</strong> (14) 3321-4200</p>
+                    <p><strong>Email:</strong> comercial@transurbbauru.com.br</p>
+                    <p><strong>Horário:</strong> Segunda a sexta, 8h30 às 18h</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section section--hidden" id="contato">
+            <div class="container">
+                <h1 class="section__title">Entre em Contato</h1>
+                
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>📞 Central de Atendimento</h3>
+                        <div class="contact-item">
+                            <strong>Telefone Principal:</strong>
+                            <a href="tel:1433214200">(14) 3321-4200</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Suporte ao Cliente:</strong>
+                            <a href="tel:1433214210">(14) 3321-4210</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>WhatsApp:</strong>
+                            <a href="https://wa.me/551433214200" target="_blank">(14) 3321-4200</a>
+                        </div>
+
+                        <h3>🏢 Endereço</h3>
+                        <address class="address">
+                            Rua Ezequiel Ramos, 6-77<br>
+                            Centro - Bauru - SP
+                        </address>
+                        
+                        <h3>⏰ Horário de Atendimento</h3>
+                        <p>Segunda a sexta: 8h30 às 18h</p>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <h3>💬 Envie sua Mensagem</h3>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Nome completo</label>
+                                <input type="text" id="name" name="name" class="form-control" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" id="email" name="email" class="form-control" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Telefone</label>
+                                <input type="tel" id="phone" name="phone" class="form-control">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Assunto</label>
+                                <select id="subject" name="subject" class="form-control" required>
+                                    <option value="">Selecione o assunto</option>
+                                    <option value="cartao">Problemas com cartão</option>
+                                    <option value="horarios">Informações sobre horários</option>
+                                    <option value="linhas">Sugestões de linhas</option>
+                                    <option value="passe-escolar">Passe escolar</option>
+                                    <option value="vale-transporte">Vale transporte</option>
+                                    <option value="reclamacao">Reclamação</option>
+                                    <option value="elogio">Elogio</option>
+                                    <option value="outros">Outros</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" class="form-label">Mensagem</label>
+                                <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn--primary btn--full-width">Enviar Mensagem</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="emergency-contacts">
+                    <h3>🚨 Contatos das Empresas</h3>
+                    <div class="emergency-grid">
+                        <div class="emergency-item">
+                            <h4>Grande Bauru</h4>
+                            <p><strong>Telefone:</strong> <a href="tel:1440091700">(14) 4009-1700</a></p>
+                            <p><strong>Endereço:</strong> Rua Sérgio Arcângelo, 3-1</p>
+                        </div>
+                        <div class="emergency-item">
+                            <h4>Cidade Sem Limites</h4>
+                            <p><strong>Telefone:</strong> <a href="tel:1432011600">(14) 3201-1600</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3>Transurb Bauru</h3>
+                    <p>Transporte público inteligente para Bauru e região</p>
+                </div>
+                <div class="footer__section">
+                    <h4>Contato</h4>
+                    <p>📞 (14) 3321-4200</p>
+                    <p>📍 Rua Ezequiel Ramos, 6-77, Centro</p>
+                </div>
+                <div class="footer__section">
+                    <h4>Horário</h4>
+                    <p>Segunda a sexta: 8h30 às 18h</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2025 Transurb Bauru. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
